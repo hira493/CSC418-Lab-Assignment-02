@@ -1,8 +1,8 @@
 import streamlit as st
 
 # Replace these values
-STUDENT_NAME = "Ahmed"
-REGISTRATION_NUMBER = "SP21-BCS-001"
+STUDENT_NAME = "Hira Khurshid"
+REGISTRATION_NUMBER = "FA23-BCS-038"
 
 st.set_page_config(
     page_title="CSC418 Lab Assignment 02",
